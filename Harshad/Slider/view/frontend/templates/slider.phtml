@@ -34,7 +34,8 @@ $chevronRight = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" str
             .hs{position:relative;overflow:hidden;max-width: var(--hs-ar-dw);height: var(--hs-ar-dh);}
         }
         .hs--full{width:100vw;max-width:99.51vw;margin-left:calc(50% - 50vw)}
-        .hs-track{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+        .hs-track{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;
+            overscroll-behavior-x:contain;height: 100%;}
         .hs-track::-webkit-scrollbar{display:none}
         .hs-slide{position:relative;flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;aspect-ratio:var(--hs-ar-m)}
         @media (min-width:768px){.hs-slide{aspect-ratio:var(--hs-ar-d)}}
