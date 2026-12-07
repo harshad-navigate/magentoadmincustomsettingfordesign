@@ -94,7 +94,7 @@ class Slider implements ArgumentInterface
         $bottomArrows = in_array($arrow, ['bl', 'bc', 'br'], true);
         $arrowBottom = ($bottomArrows && $this->getNavType() === 'both') ? 64 : 16;
 
-        return '--hs-ar-d:' . $dw . '/' . $dh . ';--hs-ar-m:' . $mw . '/' . $mh . ';'
+        return '--hs-ar-dw:' . $dw . 'px;--hs-ar-dh:' . $dh . 'px;--hs-ar-mw:' . $mw . 'px;--hs-ar-mh:' . $mh . 'px;'
             . '--hs-ab:' . ($this->color('nav/arrow_bg') ?: '#ffffff') . ';'
             . '--hs-ac:' . ($this->color('nav/arrow_color') ?: '#111827') . ';'
             . '--hs-dc:' . ($this->color('nav/dot_color') ?: '#ffffff') . ';'
